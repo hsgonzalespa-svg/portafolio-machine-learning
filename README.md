@@ -1,4 +1,4 @@
-# Portafolio de machine learning · Hillary Gonzales
+# Portafolio de machine learning 
 
 Proyectos de machine learning de punta a punta aplicados a decisiones comerciales: aprendizaje supervisado y no supervisado, feature engineering, validación rigurosa, explicabilidad y una decisión de negocio medida en dinero.
 
