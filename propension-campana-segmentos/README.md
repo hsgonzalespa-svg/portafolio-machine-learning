@@ -11,7 +11,6 @@ Un equipo de CRM, Customer Analytics o Trade Marketing de una empresa de consumo
 - [Notebook completo](notebooks/propension_campana_segmentos.ipynb) ([versión HTML para leer en el navegador](reports/propension_campana_segmentos.html))
 - [Documentación del análisis](docs/documentacion_analisis.md): decisiones de método, validación, supuestos y limitaciones
 - [Lista de campaña](data/processed/lista_campana.csv): probabilidad y decisión por cliente
-- [Preguntas de entrevista](preguntas_entrevista.md)
 
 ## Datos
 
@@ -90,6 +89,5 @@ El notebook corre de principio a fin en unos 5 minutos (la validación cruzada a
 │   ├── propension_campana_segmentos.html
 │   └── figuras/
 ├── src/descargar_datos.py
-├── preguntas_entrevista.md
 └── requirements.txt
 ```

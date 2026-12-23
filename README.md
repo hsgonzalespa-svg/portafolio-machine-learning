@@ -2,7 +2,7 @@
 
 Proyectos de machine learning de punta a punta aplicados a decisiones comerciales: aprendizaje supervisado y no supervisado, feature engineering, validación rigurosa, explicabilidad y una decisión de negocio medida en dinero.
 
-Cada proyecto trae su notebook ejecutado, un reporte HTML, la documentación del análisis (decisiones de método, validación, supuestos y limitaciones) y preguntas de entrevista.
+Cada proyecto trae su notebook ejecutado, un reporte HTML y la documentación del análisis (decisiones de método, validación, supuestos y limitaciones).
 
 ## Proyectos
 
