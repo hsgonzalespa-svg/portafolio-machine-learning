@@ -1,0 +1,7 @@
+pandas>=2.0,<3
+numpy
+scikit-learn>=1.2
+joblib
+sagemaker>=2.200,<3
+boto3
+pytest
