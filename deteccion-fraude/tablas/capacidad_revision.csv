@@ -1,0 +1,17 @@
+alertas,pct_monto_evitado,orden
+25,0.14285172372499247,Probabilidad de fraude
+50,0.28856820259393673,Probabilidad de fraude
+75,0.329914321395552,Probabilidad de fraude
+100,0.3741556912416519,Probabilidad de fraude
+150,0.5506522031800531,Probabilidad de fraude
+200,0.6170812001698847,Probabilidad de fraude
+300,0.6276294346431944,Probabilidad de fraude
+500,0.6413388295375857,Probabilidad de fraude
+25,0.44001047273852434,Pérdida esperada (probabilidad × monto)
+50,0.5453072387598432,Pérdida esperada (probabilidad × monto)
+75,0.593272083680751,Pérdida esperada (probabilidad × monto)
+100,0.606198998395618,Pérdida esperada (probabilidad × monto)
+150,0.6526691722891933,Pérdida esperada (probabilidad × monto)
+200,0.6652412932344471,Pérdida esperada (probabilidad × monto)
+300,0.6981318657615084,Pérdida esperada (probabilidad × monto)
+500,0.7217327175640765,Pérdida esperada (probabilidad × monto)
