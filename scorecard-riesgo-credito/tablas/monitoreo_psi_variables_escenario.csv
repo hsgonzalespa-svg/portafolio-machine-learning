@@ -1,0 +1,9 @@
+variable,psi,semaforo
+edad,0.25038923630963383,Alerta
+uso_lineas_revolventes,0.15098209041073823,Vigilar
+creditos_hipotecarios,0.04432027154767433,Estable
+atrasos_90_mas,0.014998562358720243,Estable
+atrasos_60_89,0.01018172513072772,Estable
+atrasos_30_59,0.007664651365151202,Estable
+ratio_deuda_ingreso,0.0037004966139767936,Estable
+dependientes,0.001636642496430983,Estable

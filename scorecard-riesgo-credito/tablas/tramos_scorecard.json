@@ -1,0 +1,74 @@
+{
+  "uso_lineas_revolventes": {
+    "cortes": [
+      0.272858571,
+      0.44515351,
+      0.700331051,
+      0.853146853,
+      0.981132075
+    ],
+    "especiales": []
+  },
+  "atrasos_90_mas": {
+    "cortes": [
+      0.0
+    ],
+    "especiales": [
+      96,
+      98
+    ]
+  },
+  "atrasos_30_59": {
+    "cortes": [
+      0.0,
+      1.0
+    ],
+    "especiales": [
+      96,
+      98
+    ]
+  },
+  "atrasos_60_89": {
+    "cortes": [
+      0.0
+    ],
+    "especiales": [
+      96,
+      98
+    ]
+  },
+  "edad": {
+    "cortes": [
+      33.0,
+      41.0,
+      54.0,
+      58.0,
+      63.0
+    ],
+    "especiales": []
+  },
+  "ratio_deuda_ingreso": {
+    "cortes": [
+      0.022078734,
+      0.396400313,
+      0.483914209,
+      0.543220162,
+      0.629585651
+    ],
+    "especiales": []
+  },
+  "creditos_hipotecarios": {
+    "cortes": [
+      0.0
+    ],
+    "especiales": []
+  },
+  "dependientes": {
+    "cortes": [
+      0.0,
+      1.0,
+      2.0
+    ],
+    "especiales": []
+  }
+}

@@ -1,0 +1,11 @@
+variable,iv,tramos,poder,seleccionada
+uso_lineas_revolventes,1.076959189689408,6,Muy fuerte (revisar),True
+atrasos_90_mas,0.851676657148901,3,Muy fuerte (revisar),True
+atrasos_30_59,0.7277455210525472,4,Muy fuerte (revisar),True
+atrasos_60_89,0.5769675221685937,3,Muy fuerte (revisar),True
+edad,0.23943032456745064,6,Medio,True
+lineas_y_creditos_abiertos,0.07682031325415416,5,Débil,False
+ingreso_mensual,0.07606366921805333,7,Débil,False
+ratio_deuda_ingreso,0.06599046684980428,7,Débil,True
+creditos_hipotecarios,0.03851786171688369,2,Débil,True
+dependientes,0.03566830493333082,5,Débil,True

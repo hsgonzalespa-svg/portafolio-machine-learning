@@ -1,0 +1,4 @@
+poblacion,nota,clientes,psi_puntaje,semaforo,variable_mas_movida,psi_variable_mas_movida,aprobacion_con_corte
+Prueba (30% separado),Misma población que el desarrollo,45000,0.0004831984943070864,Estable,ratio_deuda_ingreso,0.0003879168872773157,0.8821333333333333
+"Solicitudes nuevas (cs-test, sin etiqueta)","101,503 solicitudes del mismo concurso",101503,0.0001363256702720557,Estable,ratio_deuda_ingreso,0.0001816248556627643,0.8786242771149622
+Escenario: campaña de captación,Triple de jóvenes y doble de líneas casi copadas,20000,0.13433761230900731,Vigilar,edad,0.25038923630963383,0.8054

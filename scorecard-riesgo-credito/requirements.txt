@@ -1,0 +1,7 @@
+pandas>=2.0
+numpy
+scipy
+scikit-learn>=1.5
+matplotlib>=3.9
+jupyter
+pytest

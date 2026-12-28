@@ -1,0 +1,57 @@
+{
+  "clientes": 149999,
+  "mora_total": 0.06684044560297069,
+  "variables_scorecard": [
+    "uso_lineas_revolventes",
+    "atrasos_90_mas",
+    "atrasos_30_59",
+    "atrasos_60_89",
+    "edad",
+    "ratio_deuda_ingreso",
+    "creditos_hipotecarios",
+    "dependientes"
+  ],
+  "n_variables_candidatas": 10,
+  "entrenamiento": {
+    "auc": 0.8546457391956482,
+    "gini": 0.7092914783912965,
+    "ks": 0.5516974230081522
+  },
+  "prueba": {
+    "auc": 0.8539929710205691,
+    "gini": 0.7079859420411383,
+    "ks": 0.5542752190893503
+  },
+  "gini_ic95_prueba": [
+    0.6958390522158364,
+    0.7233050345500502
+  ],
+  "gradient_boosting_prueba": {
+    "auc": 0.865231770337207,
+    "gini": 0.730463540674414,
+    "ks": 0.5746979921200795
+  },
+  "escala": {
+    "puntos_base": 600.0,
+    "odds_base": 50.0,
+    "pdo": 20.0
+  },
+  "puntaje_min": 395,
+  "puntaje_max": 625,
+  "corte": 545,
+  "aprobacion_corte": 0.8821333333333333,
+  "mora_aprobados_corte": 0.031867190648931884,
+  "malos_evitados_corte": 0.5794547872340425,
+  "buenos_rechazados_corte": 0.08480186702228998,
+  "ganancia_por_mil_corte": 629.1333333333333,
+  "ganancia_por_mil_aprobar_todos": 398.4,
+  "diferencia_max_corte_segmento": 2.998056627014762,
+  "escenario_captacion": {
+    "mora_real": 0.10295,
+    "mora_que_espera_el_puntaje": 0.0999537429899837,
+    "gini": 0.7041239458492718,
+    "aprobacion": 0.8054,
+    "mora_aprobados": 0.043270424633722375
+  },
+  "sql_coincide_con_python": true
+}
