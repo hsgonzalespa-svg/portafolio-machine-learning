@@ -1,0 +1,239 @@
+{
+  "clientes": 64000,
+  "max_dif_estandarizada": 0.01365900039927897,
+  "impacto": [
+    {
+      "brazo": "hombres",
+      "resultado": "visita",
+      "tratados": 0.18275684047496127,
+      "control": 0.10616727682343002,
+      "impacto": 0.07658956365153125,
+      "ic_inf": 0.06995322354054365,
+      "ic_sup": 0.08322590376251884,
+      "impacto_relativo": 0.721404616781399
+    },
+    {
+      "brazo": "hombres",
+      "resultado": "compra",
+      "tratados": 0.01253109306800582,
+      "control": 0.005726086548390125,
+      "impacto": 0.006805006519615695,
+      "ic_inf": 0.005000095859574857,
+      "ic_sup": 0.008609917179656533,
+      "impacto_relativo": 1.188421876286328
+    },
+    {
+      "brazo": "hombres",
+      "resultado": "gasto",
+      "tratados": 1.422616511005773,
+      "control": 0.6527893551112361,
+      "impacto": 0.7698271558945368,
+      "ic_inf": 0.4851438978071107,
+      "ic_sup": 1.0545104139819628,
+      "impacto_relativo": 1.1792887703620063
+    },
+    {
+      "brazo": "mujeres",
+      "resultado": "visita",
+      "tratados": 0.151400383410483,
+      "control": 0.10616727682343002,
+      "impacto": 0.045233106587052985,
+      "ic_inf": 0.03889356087283511,
+      "ic_sup": 0.05157265230127086,
+      "impacto_relativo": 0.4260550702669102
+    },
+    {
+      "brazo": "mujeres",
+      "resultado": "compra",
+      "tratados": 0.008837144059475383,
+      "control": 0.005726086548390125,
+      "impacto": 0.003111057511085258,
+      "ic_inf": 0.0014986104390772236,
+      "ic_sup": 0.004723504583093292,
+      "impacto_relativo": 0.5433130436982172
+    },
+    {
+      "brazo": "mujeres",
+      "resultado": "gasto",
+      "tratados": 1.0772015710478329,
+      "control": 0.6527893551112361,
+      "impacto": 0.4244122159365967,
+      "ic_inf": 0.16895981321938208,
+      "ic_sup": 0.6798646186538113,
+      "impacto_relativo": 0.6501518638646863
+    }
+  ],
+  "qini": [
+    {
+      "campana": "hombres",
+      "enfoque": "Al azar",
+      "mean": 0.008162026653406127,
+      "std": 0.02173191379326706
+    },
+    {
+      "campana": "hombres",
+      "enfoque": "Modelo de respuesta (habitual)",
+      "mean": 0.04105192247012554,
+      "std": 0.022736126910566992
+    },
+    {
+      "campana": "hombres",
+      "enfoque": "Uplift (dos logísticas)",
+      "mean": 0.016495154005699862,
+      "std": 0.014728156820559096
+    },
+    {
+      "campana": "hombres",
+      "enfoque": "Uplift (dos modelos, T-learner)",
+      "mean": 0.0010087954008037065,
+      "std": 0.012458252950848464
+    },
+    {
+      "campana": "hombres",
+      "enfoque": "Uplift (un modelo, S-learner)",
+      "mean": 0.03753704636109252,
+      "std": 0.026673509933872797
+    },
+    {
+      "campana": "mujeres",
+      "enfoque": "Al azar",
+      "mean": 0.0013329705349002317,
+      "std": 0.04064281963682545
+    },
+    {
+      "campana": "mujeres",
+      "enfoque": "Modelo de respuesta (habitual)",
+      "mean": 0.09633876494551048,
+      "std": 0.03013714521457674
+    },
+    {
+      "campana": "mujeres",
+      "enfoque": "Uplift (dos logísticas)",
+      "mean": 0.16829699035765247,
+      "std": 0.017299181182453414
+    },
+    {
+      "campana": "mujeres",
+      "enfoque": "Uplift (dos modelos, T-learner)",
+      "mean": 0.1609635586647317,
+      "std": 0.018841028462703625
+    },
+    {
+      "campana": "mujeres",
+      "enfoque": "Uplift (un modelo, S-learner)",
+      "mean": 0.1548180173888567,
+      "std": 0.012690637027768905
+    }
+  ],
+  "presupuesto_50": {
+    "Uplift": {
+      "visitas_extra_por_mil": 40.78125000000002,
+      "pct_del_efecto_total": 0.8426150121065379
+    },
+    "Modelo de respuesta": {
+      "visitas_extra_por_mil": 30.35156250000001,
+      "pct_del_efecto_total": 0.6271186440677968
+    },
+    "Al azar": {
+      "visitas_extra_por_mil": 26.132812500000018,
+      "pct_del_efecto_total": 0.5399515738498794
+    }
+  },
+  "valor": [
+    {
+      "politica": "Nadie recibe correo",
+      "pct_contactado": 0.0,
+      "visitas_por_mil": 106.7578125,
+      "gasto_por_mil": 605.20546875,
+      "ganancia_por_mil": 242.08218750000003,
+      "ic_inf": 165.75560156250003,
+      "ic_sup": 332.04322265624995,
+      "ganancia_extra_vs_nadie": 0.0
+    },
+    {
+      "politica": "Todos reciben el correo de hombre",
+      "pct_contactado": 1.0,
+      "visitas_por_mil": 179.296875,
+      "gasto_por_mil": 1524.25546875,
+      "ganancia_por_mil": 559.762734375,
+      "ic_inf": 414.9715078125001,
+      "ic_sup": 719.6848652343749,
+      "ganancia_extra_vs_nadie": 317.680546875
+    },
+    {
+      "politica": "Todos reciben el correo de mujer",
+      "pct_contactado": 1.0,
+      "visitas_por_mil": 155.15625,
+      "gasto_por_mil": 1063.599609375,
+      "ganancia_por_mil": 375.312890625,
+      "ic_inf": 263.51853515625004,
+      "ic_sup": 524.9534179687498,
+      "ganancia_extra_vs_nadie": 133.230703125
+    },
+    {
+      "politica": "Correo de mujer al 50% con más uplift",
+      "pct_contactado": 0.5,
+      "visitas_por_mil": 147.5390625,
+      "gasto_por_mil": 846.30234375,
+      "ganancia_por_mil": 313.354921875,
+      "ic_inf": 214.560333984375,
+      "ic_sup": 436.087494140625,
+      "ganancia_extra_vs_nadie": 71.27273437499997
+    },
+    {
+      "politica": "Mitad y mitad al azar",
+      "pct_contactado": 1.0,
+      "visitas_por_mil": 167.6953125,
+      "gasto_por_mil": 1393.7308593750001,
+      "ganancia_por_mil": 508.22671875000003,
+      "ic_inf": 373.56851367187505,
+      "ic_sup": 687.6083671875001,
+      "ganancia_extra_vs_nadie": 266.14453125
+    },
+    {
+      "politica": "Modelo: el mejor correo para cada cliente",
+      "pct_contactado": 1.0,
+      "visitas_por_mil": 179.1796875,
+      "gasto_por_mil": 1520.6296875,
+      "ganancia_por_mil": 558.3300000000002,
+      "ic_inf": 414.115833984375,
+      "ic_sup": 716.8012324218749,
+      "ganancia_extra_vs_nadie": 316.2478125000001
+    }
+  ],
+  "sensibilidad": [
+    {
+      "costo_por_correo": 0.05,
+      "pct_contactado_modelo": 1.0,
+      "ganancia_modelo_por_mil": 558.3300000000002,
+      "ganancia_todos_hombre_por_mil": 559.762734375,
+      "ganancia_nadie_por_mil": 242.08218750000003
+    },
+    {
+      "costo_por_correo": 0.25,
+      "pct_contactado_modelo": 0.69015625,
+      "ganancia_modelo_por_mil": 343.17796875,
+      "ganancia_todos_hombre_por_mil": 360.0049218750001,
+      "ganancia_nadie_por_mil": 242.08218750000003
+    },
+    {
+      "costo_por_correo": 0.5,
+      "pct_contactado_modelo": 0.0770703125,
+      "ganancia_modelo_por_mil": 195.23390625,
+      "ganancia_todos_hombre_por_mil": 110.30765625000004,
+      "ganancia_nadie_por_mil": 242.08218750000003
+    },
+    {
+      "costo_por_correo": 1.0,
+      "pct_contactado_modelo": 0.0,
+      "ganancia_modelo_por_mil": 242.08218750000003,
+      "ganancia_todos_hombre_por_mil": -389.08687499999996,
+      "ganancia_nadie_por_mil": 242.08218750000003
+    }
+  ],
+  "supuestos": {
+    "margen": 0.4,
+    "costo_por_correo": 0.05,
+    "ticket_promedio": 118.37479289940829
+  }
+}

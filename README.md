@@ -9,6 +9,7 @@ Cada proyecto trae su código y la documentación de sus decisiones (método, va
 | Proyecto | Pregunta de negocio | Técnicas | Resultado |
 | --- | --- | --- | --- |
 | [¿A quién ofrecerle la próxima campaña?](./propension-campana-segmentos) | ¿A qué clientes contactar para que una campaña que perdía dinero sea rentable, y quiénes son esos clientes? | Isolation Forest, K-means / Ward / mezcla gaussiana con estabilidad bootstrap, regresión logística, random forest, gradient boosting y LightGBM con validación cruzada anidada, ablación de variables, calibración, SHAP | Contactando al 17% de la base se capta el 65% de las respuestas: de −1,318 a +578 por cada 1,000 clientes (AUC 0.91 en prueba) |
+| [Impacto incremental de campañas (uplift)](./uplift-campanas) | ¿A quién le cambia la decisión una campaña, y cuánto se gana si solo alcanza para una parte de la base? | Experimento con grupo control, S-learner y T-learner, curvas Qini, valor de políticas sin sesgo, bootstrap | Con presupuesto para el 50%, el uplift logra el 84% del efecto (63% con un modelo de respuesta); el correo ganador deja +318 dólares por cada 1,000 clientes |
 | [Scorecard de riesgo de crédito](./scorecard-riesgo-credito) | ¿A qué solicitantes aprobar, con un puntaje que riesgos pueda explicar, auditar y vigilar? | Binning monótono, WoE, IV, regresión logística, tabla de puntaje, Gini y KS, puntos de corte con sensibilidad, PSI, exportación a SQL | Gini 0.71 en prueba; con corte en 545 se aprueba el 88% y la mora de los aprobados baja de 6.7% a 3.2% |
 | [El mismo modelo en AWS SageMaker, de punta a punta](./propension-sagemaker) | ¿Cómo se entrena, versiona, aprueba, usa y vigila el modelo en la nube? | SageMaker Pipelines, Processing, Training jobs, Model Registry con aprobación, Batch Transform, endpoint y Model Monitor | Código listo para correr en una cuenta de AWS; probado en local (AUC 0.89 en prueba). Aún sin ejecución en la nube |
 
@@ -20,6 +21,8 @@ Cada proyecto trae su código y la documentación de sus decisiones (método, va
 - **Del modelo a la decisión:** la métrica final es la de negocio (ganancia, costo, alcance), con sensibilidad a los supuestos.
 
 **Herramientas:** Python (pandas, NumPy, scikit-learn, LightGBM, SHAP, SciPy, Matplotlib) · AWS SageMaker · SQL · Power BI
+
+**Inferencia causal:** experimentos con grupo control y modelos de uplift
 
 **Riesgo de crédito:** scorecards (WoE, IV, regresión logística), Gini, KS, puntos de corte y monitoreo con PSI
 
