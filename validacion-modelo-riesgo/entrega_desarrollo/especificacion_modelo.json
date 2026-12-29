@@ -1,0 +1,292 @@
+{
+  "escala": {
+    "puntaje_base": 600,
+    "odds_base": 20.0,
+    "pdo": 20.0
+  },
+  "periodo_desarrollo": [
+    "2010-01-01",
+    "2012-12-31"
+  ],
+  "variables": {
+    "ingreso_anual": {
+      "tipo": "numerica",
+      "cortes": [
+        35000.0,
+        45000.0,
+        57000.0,
+        70000.0,
+        94000.0
+      ],
+      "woe": {
+        "T0": -0.343659,
+        "T1": -0.218028,
+        "T2": -0.079568,
+        "T3": 0.112563,
+        "T4": 0.217446,
+        "T5": 0.49984
+      }
+    },
+    "dti": {
+      "tipo": "numerica",
+      "cortes": [
+        7.55,
+        11.64,
+        15.16,
+        18.79,
+        22.92
+      ],
+      "woe": {
+        "T0": 0.253363,
+        "T1": 0.14713,
+        "T2": 0.066368,
+        "T3": -0.010291,
+        "T4": -0.109764,
+        "T5": -0.279346
+      }
+    },
+    "uso_revolvente": {
+      "tipo": "numerica",
+      "cortes": [
+        25.1,
+        43.2,
+        56.9,
+        69.3,
+        82.0
+      ],
+      "woe": {
+        "Sin dato": -0.581286,
+        "T0": 0.422041,
+        "T1": 0.197752,
+        "T2": 0.023695,
+        "T3": -0.099451,
+        "T4": -0.136153,
+        "T5": -0.284804
+      }
+    },
+    "cuota_ingreso": {
+      "tipo": "numerica",
+      "cortes": [
+        0.0493,
+        0.0673,
+        0.0886,
+        0.1198
+      ],
+      "woe": {
+        "T0": 0.231377,
+        "T1": 0.147372,
+        "T2": 0.058888,
+        "T3": -0.072297,
+        "T4": -0.46175
+      }
+    },
+    "antiguedad_crediticia_anios": {
+      "tipo": "numerica",
+      "cortes": [
+        7.8303,
+        12.8296,
+        15.5811
+      ],
+      "woe": {
+        "T0": -0.143726,
+        "T1": -0.031357,
+        "T2": 0.039374,
+        "T3": 0.091227
+      }
+    },
+    "cuentas_abiertas": {
+      "tipo": "numerica",
+      "cortes": [
+        8.0
+      ],
+      "woe": {
+        "T0": 0.024065,
+        "T1": -0.016766
+      }
+    },
+    "cuentas_totales": {
+      "tipo": "numerica",
+      "cortes": [
+        12.0,
+        17.0,
+        33.0
+      ],
+      "woe": {
+        "T0": -0.149723,
+        "T1": -0.090856,
+        "T2": 0.059523,
+        "T3": 0.129488
+      }
+    },
+    "hipotecas": {
+      "tipo": "numerica",
+      "cortes": [
+        0.0,
+        2.0,
+        3.0
+      ],
+      "woe": {
+        "Sin dato": 0.138172,
+        "T0": -0.228203,
+        "T1": -0.084146,
+        "T2": 0.210036,
+        "T3": 0.230811
+      }
+    },
+    "monto": {
+      "tipo": "numerica",
+      "cortes": [
+        16950.0
+      ],
+      "woe": {
+        "T0": -0.012202,
+        "T1": 0.062798
+      }
+    },
+    "grado": {
+      "tipo": "categorica",
+      "grupos": {
+        "B": "B",
+        "A": "A",
+        "C": "C",
+        "D": "D",
+        "E": "E",
+        "F": "Otros",
+        "G": "Otros"
+      },
+      "woe": {
+        "A": 0.65064,
+        "B": 0.052284,
+        "C": -0.326625,
+        "D": -0.491648,
+        "E": -0.613557,
+        "Otros": -0.835085
+      }
+    },
+    "antiguedad_laboral": {
+      "tipo": "categorica",
+      "grupos": {
+        "10+ years": "10+ years",
+        "2 years": "2 years",
+        "< 1 year": "< 1 year",
+        "5 years": "5 years",
+        "3 years": "3 years",
+        "4 years": "4 years",
+        "1 year": "1 year",
+        "6 years": "6 years",
+        "7 years": "7 years",
+        "8 years": "8 years",
+        "Sin dato": "Sin dato",
+        "9 years": "9 years"
+      },
+      "woe": {
+        "1 year": 0.082593,
+        "10+ years": 0.022424,
+        "2 years": 0.016855,
+        "3 years": 0.064327,
+        "4 years": 0.026061,
+        "5 years": 0.028786,
+        "6 years": 0.079127,
+        "7 years": -0.111072,
+        "8 years": -0.01501,
+        "9 years": 0.034693,
+        "< 1 year": -0.027838,
+        "Sin dato": -0.44515
+      }
+    },
+    "vivienda": {
+      "tipo": "categorica",
+      "grupos": {
+        "RENT": "RENT",
+        "MORTGAGE": "MORTGAGE",
+        "OWN": "OWN",
+        "OTHER": "Otros"
+      },
+      "woe": {
+        "MORTGAGE": 0.168424,
+        "OWN": -0.090678,
+        "Otros": -0.884699,
+        "RENT": -0.117158
+      }
+    },
+    "proposito": {
+      "tipo": "categorica",
+      "grupos": {
+        "debt_consolidation": "debt_consolidation",
+        "credit_card": "credit_card",
+        "other": "other",
+        "home_improvement": "home_improvement",
+        "major_purchase": "major_purchase",
+        "small_business": "small_business",
+        "car": "car",
+        "wedding": "Otros",
+        "medical": "Otros",
+        "moving": "Otros",
+        "vacation": "Otros",
+        "house": "Otros",
+        "renewable_energy": "Otros",
+        "educational": "Otros"
+      },
+      "woe": {
+        "Otros": -0.059446,
+        "car": 0.281377,
+        "credit_card": 0.258354,
+        "debt_consolidation": -0.078597,
+        "home_improvement": 0.202303,
+        "major_purchase": 0.522038,
+        "other": -0.137608,
+        "small_business": -0.60293
+      }
+    },
+    "verificacion_ingreso": {
+      "tipo": "categorica",
+      "grupos": {
+        "Not Verified": "Not Verified",
+        "Verified": "Verified",
+        "Source Verified": "Source Verified"
+      },
+      "woe": {
+        "Not Verified": 0.045016,
+        "Source Verified": 0.002594,
+        "Verified": -0.067247
+      }
+    }
+  },
+  "variables_modelo": [
+    "grado",
+    "ingreso_anual",
+    "cuota_ingreso",
+    "uso_revolvente",
+    "proposito",
+    "hipotecas",
+    "dti",
+    "vivienda"
+  ],
+  "coeficientes": {
+    "grado": -0.8613811299728616,
+    "ingreso_anual": -0.8309403554224949,
+    "cuota_ingreso": -0.31861282801962737,
+    "uso_revolvente": -0.19914327091356981,
+    "proposito": -0.9220278332891911,
+    "hipotecas": -0.30415250568068763,
+    "dti": -0.38868434544607255,
+    "vivienda": -0.07849057163711445
+  },
+  "intercepto": -1.953791414317205,
+  "iv": {
+    "ingreso_anual": 0.07621311053406264,
+    "dti": 0.03040124908695302,
+    "uso_revolvente": 0.051777488499293686,
+    "cuota_ingreso": 0.06330567405900994,
+    "antiguedad_crediticia_anios": 0.006917009043590704,
+    "cuentas_abiertas": 0.000404180797742491,
+    "cuentas_totales": 0.010049499356681762,
+    "hipotecas": 0.031281498818943015,
+    "monto": 0.0007709974328056514,
+    "grado": 0.16722631158744078,
+    "antiguedad_laboral": 0.011147445007309471,
+    "vivienda": 0.020254784103478373,
+    "proposito": 0.042241365451638424,
+    "verificacion_ingreso": 0.0022794583843446237
+  }
+}

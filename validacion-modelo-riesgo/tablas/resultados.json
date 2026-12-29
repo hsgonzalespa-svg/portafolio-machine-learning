@@ -1,0 +1,219 @@
+{
+  "datos": {
+    "filas_fuente": 396030,
+    "filas_36m_individual": 301558,
+    "muestra_desarrollo_reconstruida": 53137,
+    "muestra_desarrollo_entregada": 53137,
+    "mismos_ids": true,
+    "estados_del_credito": {
+      "Fully Paid": 318357,
+      "Charged Off": 77673
+    }
+  },
+  "replica": {
+    "puntajes_identicos_pct": 1.0,
+    "max_dif_puntaje": 0.0,
+    "max_dif_woe": 4.985260821932513e-07,
+    "max_dif_coeficiente": 0.038053610443372805,
+    "gini_reportado": {
+      "entrenamiento": 0.30067795973109046,
+      "prueba": 0.32682652463556106
+    },
+    "gini_replica": {
+      "entrenamiento": 0.30067795973109046,
+      "prueba": 0.32682652463556106
+    },
+    "ks_reportado": {
+      "entrenamiento": 0.21582307387294586,
+      "prueba": 0.24360221131714999
+    },
+    "ks_replica": {
+      "entrenamiento": 0.21582307387294586,
+      "prueba": 0.24360221131714999
+    },
+    "dif_gini_max": 0.0
+  },
+  "metodologia": {
+    "signos_coherentes": true,
+    "woe_monotono": {
+      "ingreso_anual": true,
+      "cuota_ingreso": true,
+      "uso_revolvente": true,
+      "hipotecas": true,
+      "dti": true
+    },
+    "correlacion_max": 0.4916327469769782,
+    "par_correlacion_max": [
+      "grado",
+      "uso_revolvente"
+    ],
+    "p_valor_max": 0.7457943106539071
+  },
+  "discriminacion": [
+    {
+      "muestra": "Prueba (desarrollo)",
+      "n": 15942,
+      "tasa_malos": 0.1243884079789236,
+      "pd_media": 0.1235293937860196,
+      "gini": 0.32682652463556106,
+      "gini_ic_inf": 0.3012490141771918,
+      "gini_ic_sup": 0.3537607071076094,
+      "ks": 0.24360221131714999,
+      "caida_relativa_gini": 0.0,
+      "semaforo_gini": "Verde",
+      "gini_retador": 0.3322671390825167,
+      "gini_sin_grado": 0.2662688370888926
+    },
+    {
+      "muestra": "Fuera de tiempo 2013",
+      "n": 80366,
+      "tasa_malos": 0.12183012716820546,
+      "pd_media": 0.13544455544045117,
+      "gini": 0.31577499603563575,
+      "gini_ic_inf": 0.3054011520889376,
+      "gini_ic_sup": 0.3262133710956428,
+      "ks": 0.2295767498928093,
+      "caida_relativa_gini": 0.03381466241838446,
+      "semaforo_gini": "Verde",
+      "gini_retador": 0.3141536931648281,
+      "gini_sin_grado": 0.23552212042890153
+    },
+    {
+      "muestra": "Fuera de tiempo 2014",
+      "n": 75942,
+      "tasa_malos": 0.18939453793684655,
+      "pd_media": 0.13557112712233024,
+      "gini": 0.3536267673570155,
+      "gini_ic_inf": 0.34351201166818546,
+      "gini_ic_sup": 0.36438309835425337,
+      "ks": 0.25858778083763584,
+      "caida_relativa_gini": -0.08200143103849647,
+      "semaforo_gini": "Verde",
+      "gini_retador": 0.34577469294756735,
+      "gini_sin_grado": 0.27878152203933393
+    }
+  ],
+  "hosmer_lemeshow": [
+    {
+      "muestra": "Prueba (desarrollo)",
+      "estadistico_hl": 7.80519362526067,
+      "p_valor_hl": 0.4527272374873278
+    },
+    {
+      "muestra": "Fuera de tiempo 2013",
+      "estadistico_hl": 147.27957439576204,
+      "p_valor_hl": 7.23840015467366e-28
+    },
+    {
+      "muestra": "Fuera de tiempo 2014",
+      "estadistico_hl": 2018.2425867150116,
+      "p_valor_hl": 0.0
+    }
+  ],
+  "estabilidad": [
+    {
+      "muestra": "Fuera de tiempo 2013",
+      "psi_puntaje": 0.03112976732722022,
+      "semaforo": "Verde",
+      "csi_grado": 0.08360284612892646,
+      "csi_ingreso_anual": 0.01546921569993091,
+      "csi_cuota_ingreso": 0.04045752424839986,
+      "csi_uso_revolvente": 0.05747363791457646,
+      "csi_proposito": 0.11493998240096054,
+      "csi_hipotecas": 3.8690439539056443,
+      "csi_dti": 0.03820646624276299,
+      "csi_vivienda": 0.023832472878465356
+    },
+    {
+      "muestra": "Fuera de tiempo 2014",
+      "psi_puntaje": 0.03267125865334934,
+      "semaforo": "Verde",
+      "csi_grado": 0.09118797421968947,
+      "csi_ingreso_anual": 0.02577023924132185,
+      "csi_cuota_ingreso": 0.010906464596923397,
+      "csi_uso_revolvente": 0.05070082623647992,
+      "csi_proposito": 0.10758367850260084,
+      "csi_hipotecas": 3.8775255971584657,
+      "csi_dti": 0.05510487109896888,
+      "csi_vivienda": 0.01744859159043581
+    }
+  ],
+  "hipotecas_sin_dato_desarrollo": 0.43086436348971635,
+  "cortes_rango": [
+    554.0,
+    561.0,
+    566.0,
+    572.0,
+    578.0,
+    585.0,
+    594.0
+  ],
+  "recomendaciones": [
+    {
+      "id": "R-01",
+      "area": "Desempeño (calibración)",
+      "criticidad": "Alta",
+      "hallazgo": "En 2014 la PD media fue 13.6% y el default observado 18.9%; los 8 rangos subestiman (prueba binomial, p < 0.05) y Hosmer-Lemeshow rechaza.",
+      "recomendacion": "Recalibrar la PD con cosechas recientes y confirmar con la cartera completa si el alza es real.",
+      "responsable": "Científico de datos dueño del modelo",
+      "plazo_dias": 30,
+      "estado": "Abierta",
+      "evidencia": "tablas/backtesting_rangos.csv"
+    },
+    {
+      "id": "R-02",
+      "area": "Datos",
+      "criticidad": "Alta",
+      "hallazgo": "La base solo trae créditos terminados (pagados o castigados); faltan los vigentes, por lo que la tasa de default de las cosechas recientes puede estar inflada.",
+      "recomendacion": "Pedir la cartera completa con créditos vigentes y una fecha de corte para medir default a 12 meses.",
+      "responsable": "Product owner y equipo de datos",
+      "plazo_dias": 30,
+      "estado": "Abierta",
+      "evidencia": "tablas/cosechas_trimestrales.csv"
+    },
+    {
+      "id": "R-03",
+      "area": "Datos y metodología",
+      "criticidad": "Alta",
+      "hallazgo": "La variable hipotecas falta en el 100% de 2010-2011 y en el 14% de 2012 (43% del entrenamiento); desde 2013 nunca falta. Su tramo 'Sin dato' mide la fecha de desembolso, no el riesgo, y su CSI es 3.88.",
+      "recomendacion": "Reestimar sin ese tramo, usando solo cosechas con el dato, o retirar la variable.",
+      "responsable": "Científico de datos dueño del modelo",
+      "plazo_dias": 60,
+      "estado": "Abierta",
+      "evidencia": "tablas/faltantes_por_anio.csv"
+    },
+    {
+      "id": "R-04",
+      "area": "Metodología",
+      "criticidad": "Media",
+      "hallazgo": "El modelo depende del grado que asigna Lending Club: sin él, el Gini de 2013 baja de 0.32 a 0.24. Un cambio en esa calificación externa cambia el modelo.",
+      "recomendacion": "Documentar la dependencia, vigilar la distribución del grado y tener un plan si cambia su política.",
+      "responsable": "Product owner del modelo",
+      "plazo_dias": 60,
+      "estado": "Abierta",
+      "evidencia": "tablas/discriminacion.csv"
+    },
+    {
+      "id": "R-05",
+      "area": "Metodología",
+      "criticidad": "Baja",
+      "hallazgo": "La variable vivienda no es significativa (z = -0.32) y aporta poco (IV 0.020).",
+      "recomendacion": "Evaluar retirarla en la próxima versión para simplificar el modelo.",
+      "responsable": "Científico de datos dueño del modelo",
+      "plazo_dias": 90,
+      "estado": "Abierta",
+      "evidencia": "tablas/replica_coeficientes.csv"
+    },
+    {
+      "id": "R-06",
+      "area": "Seguimiento",
+      "criticidad": "Media",
+      "hallazgo": "El propósito del crédito cambió de mezcla (CSI 0.11 en 2013) y dos propósitos se subestiman en 2013 (mejoras del hogar y compras grandes).",
+      "recomendacion": "Sumar al informe de seguimiento la calibración por propósito y por grado, con umbrales y alertas.",
+      "responsable": "Equipo de seguimiento",
+      "plazo_dias": 90,
+      "estado": "Abierta",
+      "evidencia": "tablas/backtesting_segmentos_2013.csv"
+    }
+  ]
+}
